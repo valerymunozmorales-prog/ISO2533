@@ -5,37 +5,38 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ISO 25000 e ISO 33000</title>
 <link href="https://fonts.googleapis.com/css?family=Raleway:300,400,600,700|Montserrat:300,400,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body>
 
 <header>
-  <h3>AX <span>IT</span></h3>
+  <a class="marca" href="#inicio">ISO 25000 <span>·</span> ISO 33000</a>
   <nav>
-    <a href="#features">Features</a>
-    <a href="#about">About</a>
-    <a href="#pricing">Pricing</a>
-    <a href="#reviews">Reviews</a>
-    <a href="#contact">Contact</a>
+    <a href="#caracteristicas">Características</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#planes">Planes</a>
+    <a href="#usuarios">Usuarios</a>
+    <a href="#contacto">Contacto</a>
   </nav>
 </header>
 
 <section class="inicio" id="inicio">
   <div class="inicio-texto">
-    <h1>AX<span>IT</span></h1>
     <h2>CALIDAD DE SOFTWARE Y EVALUACIÓN DE PROCESOS</h2>
     <hr>
-    <p>Conoce las normas ISO/IEC 25000 para evaluar la calidad del producto de software y la serie ISO/IEC 33000 para evaluar la capacidad de los procesos.</p>
+    <p>ISO/IEC 25000 mide qué tan bueno es un software. ISO/IEC 33000 mide qué tan bien trabaja el equipo que lo construye. Aquí aprendes las dos, paso a paso.</p>
     <a class="boton-borde" href="#nosotros">Descargar guía</a>
   </div>
+
   <div class="formulario">
     <h3>Recibe la guía <span>Gratis</span> hoy</h3>
     <div class="campos">
-    <input type="text" placeholder="Nombre">
-    <input type="email" placeholder="Correo">
-    <input type="password" placeholder="Contraseña">
-    <button>Comenzar</button>
+      <input type="text" placeholder="Nombre">
+      <input type="email" placeholder="Correo">
+      <input type="text" placeholder="Empresa o institución">
+      <button>Comenzar</button>
+    </div>
   </div>
 </section>
 
@@ -46,78 +47,70 @@
   </div>
   <div class="iconos">
     <img src="assets/images/face.png" alt="Facebook">
-    <img src="assets/images/tw.png" alt="Twitter">           
-    <img src="assets/images/g+.png" alt="g+"> 
+    <img src="assets/images/tw.png" alt="Twitter">
+    <img src="assets/images/g+.png" alt="g+">
     <img src="assets/images/pi.png" alt="pi">
     <img src="assets/images/insta.png" alt="insta">
-
-
-
-
-
-
-
-
-
-
-
-    
     <img src="assets/images/su.png" alt="su">
     <img src="assets/images/rss.png" alt="rss">
   </div>
 </section>
 
-
 <section class="gris pestanas" id="caracteristicas">
   <div class="botones-tab">
-    <div class="tab activa" id="b1" onclick="mostrar(1)">TAB 1</div>
-    <div class="tab" id="b2" onclick="mostrar(2)">TAB 2</div>
-    <div class="tab" id="b3" onclick="mostrar(3)">TAB 3</div>
+    <div class="tab activa" id="b1" onclick="mostrar(1)">ISO 25000</div>
+    <div class="tab" id="b2" onclick="mostrar(2)">ISO 25010</div>
+    <div class="tab" id="b3" onclick="mostrar(3)">ISO 33000</div>
   </div>
 
   <div>
     <div class="contenido" id="c1">
-      <h3>ISO/IEC 25000: la familia SQuaRE</h3>
-      <p>SQuaRE reúne las normas que definen cómo especificar, medir y evaluar la calidad de un producto de software.</p>
-      <p>Sus divisiones cubren la gestión de calidad, el modelo de calidad (ISO 25010), la medición, los requisitos y la evaluación.</p>
+      <h3>ISO/IEC 25000 (SQuaRE): la calidad del producto</h3>
+      <p>SQuaRE significa <em>Software product Quality Requirements and Evaluation</em>. Es una familia de normas que ayuda a definir qué es un software de buena calidad y a medirlo con criterios comunes.</p>
+      <p>Se organiza en cinco divisiones: gestión de calidad (2500n), modelo de calidad (2501n), medición (2502n), requisitos (2503n) y evaluación (2504n).</p>
       <a class="boton" href="#">Descargar</a>
     </div>
+
     <div class="contenido oculto" id="c2">
-      <h3>ISO/IEC 25010: modelo de calidad</h3>
-      <p>Define ocho características: adecuación funcional, eficiencia de desempeño, compatibilidad, usabilidad, fiabilidad, seguridad, mantenibilidad y portabilidad.</p>
+      <h3>ISO/IEC 25010: el modelo de calidad</h3>
+      <p>Es la norma más conocida de la familia. En su versión de 2011 define ocho características: adecuación funcional, eficiencia de desempeño, compatibilidad, usabilidad, fiabilidad, seguridad, mantenibilidad y portabilidad. La edición de 2023 la actualiza y agrega la seguridad operacional (safety).</p>
       <p>También define la calidad en uso: efectividad, eficiencia, satisfacción, ausencia de riesgos y cobertura de contexto.</p>
       <a class="boton" href="#">Descargar</a>
     </div>
+
     <div class="contenido oculto" id="c3">
-      <h3>ISO/IEC 33000: evaluación de procesos</h3>
-      <p>La serie 33000 reemplaza a ISO/IEC 15504 (SPICE) y establece los requisitos para evaluar la capacidad de los procesos.</p>
-      <p>ISO/IEC 33020 define seis niveles de capacidad, del nivel 0 (incompleto) al nivel 5 (optimizado).</p>
+      <h3>ISO/IEC 33000: la capacidad de los procesos</h3>
+      <p>La serie 33000 reemplaza a ISO/IEC 15504 (SPICE) y establece cómo evaluar qué tan bien funciona un proceso, por ejemplo el de desarrollo o el de pruebas de software.</p>
+      <p>ISO/IEC 33020 define seis niveles de capacidad: 0 Incompleto, 1 Realizado, 2 Gestionado, 3 Establecido, 4 Predecible y 5 Innovador.</p>
       <a class="boton" href="#">Descargar</a>
     </div>
   </div>
 
-  <img src="img/ciudad-vector.png" alt="Ilustración">
+  <img src="assets/images/imagen1.png" alt="Ilustración">
 </section>
 
 
 <section class="imagen-texto" id="nosotros">
-  <img class="sombra" src="img/imagen1.jpg" alt="Calidad de software">
-  <div>
-    <h3>Normas que debes conocer</h3>
+  <img class="sombra" src="assets/images/IMAGEN.png" alt="Calidad de software">
+
+  <div class="contenido">
+    <h3>Dos normas, dos preguntas</h3>
     <hr>
-    <p>Estas dos familias de normas se complementan: una evalúa el producto y la otra evalúa el proceso con el que se construye.</p>
+    <p>Una norma evalúa lo que construyes y la otra evalúa cómo lo construyes. Juntas dan una imagen completa de la calidad.</p>
+
     <div class="item">
-      <i class="fa fa-cloud-download circulo"></i>
+      <span class="icono"><i class="fa fa-cloud-upload"></i></span>
       <div>
-        <h4>ISO/IEC 25000 (SQuaRE)</h4>
-        <p>Evalúa la calidad del producto con características, subcaracterísticas y métricas.</p>
+        <h4>ISO/IEC 25000: ¿qué tan bueno es el producto?</h4>
+        <p>Mide características como usabilidad, seguridad o fiabilidad con métricas definidas.</p>
       </div>
     </div>
+
     <div class="item">
-      <i class="fa fa-cloud-download circulo"></i>
+      <span class="icono"><i class="fa fa-cloud-download"></i></span>
       <div>
-        <h4>ISO/IEC 33000</h4>
-        <p>Evalúa la capacidad de los procesos con un modelo de referencia y niveles claros.</p>
+        <h4>ISO/IEC 33000: ¿qué tan bien trabajamos?</h4>
+        <p>Evalúa la capacidad de los procesos en una escala de 0 a 5, de incompleto a innovador.</p>
       </div>
     </div>
   </div>
@@ -128,23 +121,188 @@
   <div>
     <h3>Producto y proceso</h3>
     <hr>
-    <p>La calidad de un producto de software depende en gran parte de la calidad del proceso que lo produce. Por eso ISO 25000 e ISO 33000 se usan juntas.</p>
-    <p>Evaluar ambos permite detectar defectos antes, reducir costos y dar confianza al cliente.</p>
+    <p>Piensa en una panadería. ISO 25000 equivale a probar el pan: sabor, textura y frescura. ISO 33000 equivale a revisar la receta y la forma de hornear: si se siguen los pasos y si el resultado se repite todos los días.</p>
+    <p>La calidad del software depende en gran parte de la calidad del proceso que lo produce. Por eso se usan juntas: detectas defectos antes, reduces costos y das confianza al cliente.</p>
   </div>
-  <img class="sombra" src="img/imagen2.jpg" alt="Producto y proceso">
+  <img class="sombra" src="assets/images/Imagen3.jpg" alt="Producto y proceso">
 </section>
-
 
 <section class="centro">
   <h2>POR QUÉ SON IMPORTANTES</h2>
   <hr>
-  <p>Las normas ISO ofrecen un lenguaje común para medir y mejorar la calidad.</p>
+  <p class="centro-sub">Las normas ISO ofrecen un lenguaje común para medir y mejorar la calidad.</p>
+
   <div class="tres">
     <div>
-      <i class="fa fa-lightbulb-o circulo grande"></i>
+     <i class="fa-solid fa-chart-column icono-calidad"></i>
       <h4>Medición objetiva</h4>
       <p>Las métricas de ISO 25000 permiten medir la calidad con datos y no con opiniones.</p>
     </div>
+
     <div>
-      <i class="fa fa-keyboard-o circulo grande"></i>
+     <i class="fa-solid fa-shield-halved icono-calidad"></i>
       <h4>Procesos confiables</h4>
+      <p>ISO 33000 evalúa la capacidad de los procesos para que los resultados sean predecibles y repetibles.</p>
+    </div>
+
+    <div>
+  <i class="fa-solid fa-arrows-rotate icono-calidad"></i>
+      <h4>Mejora continua</h4>
+      <p>Ambas normas señalan dónde mejorar y permiten comprobar si los cambios realmente funcionan.</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="gris centro precios" id="planes">
+  <h2>PLANES DE EVALUACIÓN</h2>
+  <hr>
+  <p class="centro-sub">Elige cómo quieres evaluar la calidad de tu producto y de tus procesos de software.</p>
+
+  <div class="planes">
+
+    <div class="plan">
+      <div class="plan-titulo"><h4>Guía básica</h4></div>
+      <div class="plan-precio">
+        <div class="precio"><span>$</span>0</div>
+        <small>Gratis</small>
+      </div>
+      <ul>
+        <li>Introducción a ISO 25000</li>
+        <li>Introducción a ISO 33000</li>
+        <li>Modelo de calidad ISO 25010</li>
+        <li>Niveles de capacidad 0 a 5</li>
+        <li>Plantillas básicas</li>
+        <li>Soporte por correo</li>
+      </ul>
+    </div>
+
+    <div class="plan grande">
+      <div class="plan-titulo"><h4>Producto y proceso</h4></div>
+      <div class="plan-precio">
+        <div class="precio"><span>$</span>19</div>
+        <small>Pago mensual</small>
+      </div>
+      <div class="popular">LO MÁS SOLICITADO</div>
+      <ul>
+        <li>Características de calidad</li>
+        <li>Métricas de ISO 25000</li>
+        <li>Evaluación según ISO 33020</li>
+        <li>Informe de resultados</li>
+        <li>Plan de mejora</li>
+        <li>Soporte por correo</li>
+      </ul>
+    </div>
+
+    <div class="plan">
+      <div class="plan-titulo"><h4>Empresarial</h4></div>
+      <div class="plan-precio">
+        <div class="precio"><span>$</span>70</div>
+        <small>Pago mensual</small>
+      </div>
+      <ul>
+        <li>Evaluación completa de producto</li>
+        <li>Evaluación completa de procesos</li>
+        <li>Seguimiento de niveles 0 a 5</li>
+        <li>Informe detallado</li>
+        <li>Plan de mejora personalizado</li>
+        <li>Soporte 24/7</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="centro" id="usuarios">
+  <h2>QUIÉN USA ESTAS NORMAS</h2>
+  <hr>
+  <p class="centro-sub">Cada persona del proyecto las aprovecha de una forma distinta.</p>
+
+  <div class="tarjetas">
+    <div>
+      <div class="cita">
+        Define qué significa "buen software" en cada proyecto y comprueba con métricas de ISO 25000 que se cumpla.
+      </div>
+      <div class="persona">
+        <img src="assets/images/01.jpg" alt="">
+        <div>
+          <h4>Líder de calidad</h4>
+          <small>ISO 25000</small>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="cita">
+        Usa los resultados de ISO 33000 para ver qué parte del proceso falla y qué práctica mejorar primero.
+      </div>
+      <div class="persona">
+        <img src="assets/images/02.jpg" alt="">
+        <div>
+          <h4>Equipo de desarrollo</h4>
+          <small>ISO 33000</small>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="cita">
+        Revisa informes basados en normas reconocidas para confiar en el producto sin depender de opiniones.
+      </div>
+      <div class="persona">
+        <img src="assets/images/03.jpg" alt="">
+        <div>
+          <h4>Cliente o auditor</h4>
+          <small>ISO 25000 y 33000</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="banner">
+  <h2>CALIDAD QUE SE PUEDE MEDIR</h2>
+  <hr>
+  <p>Descarga la guía y conoce cómo aplicar ISO 25000 e ISO 33000 en tu equipo.</p>
+  <a class="boton-borde" href="#inicio">Descargar guía</a>
+</section>
+
+
+<section class="centro" id="contacto">
+  <h2>CONTÁCTANOS</h2>
+  <hr>
+  <p class="centro-sub">¿Tienes dudas sobre ISO 25000 o ISO 33000? Escríbenos.</p>
+
+  <form class="contacto-form" onsubmit="return false;">
+    <div class="contacto">
+      <div>
+        <input type="text" placeholder="Nombre">
+        <input type="email" placeholder="Correo">
+        <input type="text" placeholder="Asunto">
+      </div>
+      <div>
+        <textarea placeholder="Mensaje"></textarea>
+      </div>
+    </div>
+    <button class="enviar" type="submit">Enviar mensaje</button>
+  </form>
+</section>
+
+
+<footer>
+  <div class="iconos-pie">
+    <img src="assets/images/face.png" alt="Facebook">
+    <img src="assets/images/tw.png" alt="Twitter">
+    <img src="assets/images/g+.png" alt="g+">
+    <img src="assets/images/pi.png" alt="pi">
+    <img src="assets/images/insta.png" alt="insta">
+    <img src="assets/images/su.png" alt="su">
+    <img src="assets/images/rss.png" alt="rss">
+  </div>
+  <p>© 2026 ISO 25000 e ISO 33000. Valery Muñoz Morales</p>
+</footer>
+
+</body>
+</html>
